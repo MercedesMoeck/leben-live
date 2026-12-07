@@ -1,0 +1,1 @@
+import{k as e,w as o}from"./index-7bpxd6zj.js";import"./start-DGpRaYDi.js";import"./chess-DxAzgIF0.js";function n(){const a=e.flatMap(i=>i.lektionen.map(t=>({id:`pol:${t.id.replace(/^pol-/,"")}`,kind:"fact",variant:"fact",title:t.title,region:i.region,data:t})));return o(a)}const m={main:n()};export{m as POL_PFADE};
